@@ -200,8 +200,8 @@ bundle exec rspec
 
 ## Geliştirici
 
-- [Your Name]
-- GitHub: [Your GitHub Profile]
+- [Beyza Gül Demir]
+- GitHub: [https://github.com/beyzaguldemir]
 
 ## Lisans
 
